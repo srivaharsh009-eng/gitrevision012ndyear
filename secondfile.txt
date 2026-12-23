@@ -1,1 +1,2 @@
 git preactice
+Second line in second file 
